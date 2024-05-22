@@ -4,4 +4,9 @@ Path2Precision is dynamic platform able to  manage comprehensive clinical data m
 
 ## Benefits of using Path2Precision platform:
 
-- Track consistency of the data. Exploratory analysis of the data quality as incorrect format, missing values or misalignment with design criteria.
+- Track consistency and quality of the data. Exploratory analysis of the data quality as incorrect format, missing values or misalignment with design criteria.
+- Ensure data accuracy by cross checking metrics with completely automated calculation addressing any finding independly with a query associated a customised for each case.
+- Exploratory check and analysis like identifying outliers using Tumor Growth Kinetics.
+- categorisation of free text input using NLP.
+- Excelent platform to stablish data reconciliation pipelines.
+- Use os synthetic data to speed up development and optimization of processes.
