@@ -35,14 +35,6 @@ Path2Precision is a dynamic platform designed to manage comprehensive clinical d
 - **Data Visualization Tool**: Integrates standardized criteria with exploratory analysis for enhanced data interpretation.
 - **Detailed Subject-Centric View**: Supports targeted decision-making with comprehensive safety reviews.
 
-## Additional Notes
-
-- **Population**: Includes data on 165k+ individuals on GLP-1 and 300k+ matched controls.
-- **Diversity**: Clarification needed on how the dataset represents a heterogeneous population.
-- **Unstructured Data**: More information required on handling unstructured data.
-- **Multimodal Data**: Availability at the subject level needs clarification.
-- **PII Data and Compliance**: Clarification needed on PII data and compliance restrictions.
-
 ## Contact Information
 
 For a deeper dive into our system's capabilities or to discuss how we can tailor it to your clinical trial needs, please don't hesitate to reach out.
