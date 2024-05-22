@@ -36,6 +36,12 @@ Path2Precision is a dynamic platform designed to manage comprehensive clinical d
 - **Data Visualization Tool**: Integrates standardized criteria with exploratory analysis for enhanced data interpretation.
 - **Detailed Subject-Centric View**: Supports targeted decision-making with comprehensive safety reviews.
 
+## Documents
+
+- **Detailed Presentation**: [Here](https://github.com/juagarmar/path2precision/blob/main/Path%20to%20Precision%20PDF%20Long.pdf)
+- **Short Presentation**: [Here](https://github.com/juagarmar/path2precision/blob/main/Path%20to%20Precision%20PDF%20Short.pdf)
+- **Example**: [Here](https://github.com/juagarmar/path2precision/blob/main/Synthetic_Example_RECIST1.1%20v2.xlsx)
+
 ## Contact Information
 
 For a deeper dive into our system's capabilities or to discuss how we can tailor it to your clinical trial needs, please don't hesitate to reach out.
