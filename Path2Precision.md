@@ -10,7 +10,7 @@ Path2Precision is a dynamic platform designed to manage comprehensive clinical d
 - **Categorize Free Text Input**: Using NLP for better data organization.
 - **Establish Data Reconciliation Pipelines**: An excellent platform for setting up data reconciliation processes.
 - **Utilize Synthetic Data**: Speed up development and optimization of processes using synthetic data.
-- **Multimodal Analysis**: of data combining different parts of the eCRF.
+- **Multimodal Analysis**: combining different parts of the eCRF.
 
 ## Key Features
 
